@@ -12,6 +12,9 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
+        Role::create(['name' => 'admin']);
+        Role::create(['name' => 'manager']);
+
         $admin = User::factory()->create([
             'name' => 'Admin',
             'email' => 'admin@example.com',
